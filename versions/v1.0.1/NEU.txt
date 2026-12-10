@@ -1,1 +1,0 @@
-v1.0.1 – Bedienung: Scrollen in der Seitenleiste zoomt nicht mehr, Zoom zur Maus, START immer oben. Erste Version mit Starter (Auto-Update).
