@@ -1,0 +1,1 @@
+v1.4.0: realistisches Fahren (Rückwärtsgang, Wenden, Federung), keine Fahrten durch Häuser, Route + Absitzpunkt im Aufstellen planen, Rampen/Türen, Rückstoss, Gras (Menü: Gras), Mündungsfeuer seitlich, Markierungen wieder sichtbar
