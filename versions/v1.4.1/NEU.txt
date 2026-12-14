@@ -1,1 +1,0 @@
-v1.4.1: Route mit gedrückter Maustaste zeichnen, Aufstellzone je Karte eingezeichnet (reicht in Wald an der Front), Fahrzeuge kommen nicht durch stehenden Wald, keine Fahrzeuge in eingeschlossenen Lichtungen
