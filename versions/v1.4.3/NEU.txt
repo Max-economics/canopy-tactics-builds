@@ -1,1 +1,0 @@
-v1.4.3: Fahrzeuge fahren nicht mehr ineinander oder in Häuser/Wald (Rumpf-Prüfung alle 0,5 m, auch gegen Wracks), Wegsuche um stehende Fahrzeuge, Überfahrenes wird plattgedrückt (Zäune, Hecken, Schuppen, Garagen) oder fällt um (Masten), Panzer drücken Mauern um
